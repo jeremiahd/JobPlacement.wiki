@@ -30,13 +30,13 @@ ISS
 
 Glossary
 
-![](https://github.com/jeremiahd/JobPlacement/blob/master/glossary/glossary04.png)
+![](https://github.com/jeremiahd/JobPlacement/blob/master/glossary/glossary03.png)
 
-![](https://github.com/jeremiahd/JobPlacement/blob/master/glossary/glossary01.png)
+![](https://github.com/jeremiahd/JobPlacement/blob/master/glossary/glossary04.png)
 
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/glossary/glossary02.png)
 
-![](https://github.com/jeremiahd/JobPlacement/blob/master/glossary/glossary03.png)
+![](https://github.com/jeremiahd/JobPlacement/blob/master/glossary/glossary01.png)
 
 Planets
 
