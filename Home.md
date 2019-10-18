@@ -6,6 +6,9 @@ During my time at TTA...
 
 Back End Stories<br>
 [News](#news)<br>
+[ISS](#iss)<br>
+[Glossary](#glossary)<br>
+[Planets](#planets)<br>
 Front End Stories<br>
 <br>
 
@@ -24,7 +27,7 @@ Front End Stories<br>
 
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/news/news04.png)
 
-ISS
+# ISS
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/iss/iss03.png)
 
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/iss/iss01.png)
@@ -33,7 +36,7 @@ ISS
 
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/iss/iss04.png)
 
-Glossary
+# Glossary
 
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/glossary/glossary03.png)
 
@@ -43,7 +46,7 @@ Glossary
 
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/glossary/glossary01.png)
 
-Planets
+# Planets
 
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/planets/planets04.png)
 
