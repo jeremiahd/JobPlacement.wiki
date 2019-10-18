@@ -21,7 +21,7 @@ During my time at TTA...<br><br>
 
 # Back End Stories
 
-## News 
+### News 
 [top](#)
 * Flight News <br>
 * Discovery News <br>
@@ -36,7 +36,7 @@ During my time at TTA...<br><br>
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/news/news04.png)
 
 
-## ISS
+### ISS
 [top](#)
 
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/iss/iss03.png)
@@ -48,7 +48,7 @@ During my time at TTA...<br><br>
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/iss/iss04.png)
 
 
-## Glossary
+### Glossary
 [top](#)
 
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/glossary/glossary03.png)
@@ -60,7 +60,7 @@ During my time at TTA...<br><br>
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/glossary/glossary01.png)
 
 
-## Planets
+### Planets
 [top](#)
 
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/planets/planets04.png)
