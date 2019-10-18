@@ -2,16 +2,22 @@
 ## The Tech Academy Live Project
 
 ### Introduction
-During my time at TTA...
+During my time at TTA...<br><br>
 <br>
-Back End Stories<br>
+### Back End Stories<br>
 [News](#news)<br>
 [ISS](#iss)<br>
 [Glossary](#glossary)<br>
 [Planets](#planets)<br>
-Front End Stories<br>
+
+### Front End Stories<br>
+[Nav Bar Functionality](#nav-bar-functionality)<br>
+[Template Inheritance](#template-inheritance)
 <br>
 <br>
+
+
+
 ### Back End Stories
 # News
 ( 3 Stories )
@@ -59,10 +65,10 @@ Front End Stories<br>
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/planets/planets03.png)
 
 # Front End Stories
-Nav Bar Functionality
+### Nav Bar Functionality
 * Nav Bar was first set up to only reference points on the home page.  My task was to change these links to dynamic links using the django template language.
 
-Template Inheritance
+### Template Inheritance
 * My task was to work with the base template, and each existing app's templates to create a consistency among the views that followed a proper DOM model.
 
 # Other Skills
