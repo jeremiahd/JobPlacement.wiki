@@ -5,12 +5,13 @@
 During my time at TTA...
 
 Back End Stories<br>
-[News](#News)<br>
+[News](#news)<br>
 Front End Stories<br>
 <br>
 
 ### Back End Stories
-#News - ( 3 Stories )
+# News
+( 3 Stories )
 * Flight News <br>
 * Discovery News <br>
 * SETI News <br>
