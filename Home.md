@@ -6,21 +6,24 @@ During my time at TTA...<br><br>
 <br>
 ### Back End Stories<br>
 [News](#news)<br>
+* News app dedicated to different news from different sources around the internet.
 [ISS](#iss)<br>
+* App that displays the location of the International Space Station.
 [Glossary](#glossary)<br>
+* Wiki glossary app that grabs and displays a large list of Space terms and their definitions.
 [Planets](#planets)<br>
-
+* This planet app lists our solar system planets by an image that links to a more detailed planet view.
 
 ### Front End Stories<br>
 [Nav Bar Functionality](#nav-bar-functionality)<br>
 [Template Inheritance](#template-inheritance)
-
-
+<br>
+<br>
 ### Miscellaneous <br>
 [Other Skills](#other-skills)
-
-
-
+<br>
+<br>
+<br>
 # Back End Stories
 
 ### News 
