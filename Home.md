@@ -1,17 +1,17 @@
-# Jeremiah Davis
-## The Tech Academy Live Project
-
+# Jeremiah Davis<br>
+## The Tech Academy Live Project<br>
+<br>
 ### Introduction
-During my time at TTA...
-
-Back End Stories<br>
+During my time at TTA...<br>
+<br>
+**Back End Stories**<br>
 [News](#news)<br>
 [ISS](#iss)<br>
 [Glossary](#glossary)<br>
 [Planets](#planets)<br>
 Front End Stories<br>
 <br>
-
+<br>
 ### Back End Stories
 # News
 ( 3 Stories )
@@ -58,11 +58,11 @@ Front End Stories<br>
 
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/planets/planets03.png)
 
-### Front End Stories
+# Front End Stories
 Nav Bar Functionality
 * Nav Bar was first set up to only reference points on the home page.  My task was to change these links to dynamic links using the django template language.
 
 Template Inheritance
 * My task was to work with the base template, and each existing app's templates to create a consistency among the views that followed a proper DOM model.
 
-### Other Skills
+# Other Skills
