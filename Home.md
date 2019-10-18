@@ -40,6 +40,16 @@ Glossary
 
 Planets
 
+![](https://github.com/jeremiahd/JobPlacement/blob/master/planets/planets04.png)
+
+![](https://github.com/jeremiahd/JobPlacement/blob/master/planets/planets05.png)
+
+![](https://github.com/jeremiahd/JobPlacement/blob/master/planets/planets01.png)
+
+![](https://github.com/jeremiahd/JobPlacement/blob/master/planets/planets02.png)
+
+![](https://github.com/jeremiahd/JobPlacement/blob/master/planets/planets03.png)
+
 ### Front End Stories
 Nav Bar Functionality
 
