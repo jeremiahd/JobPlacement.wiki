@@ -8,6 +8,7 @@ Front End Stories
 
 ### Back End Stories
 News - ( 3 Stories )
+![](/news/news03.png)
 * Flight News
 * Discovery News
 * SETI News
