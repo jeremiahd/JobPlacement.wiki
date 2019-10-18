@@ -8,15 +8,25 @@ Front End Stories
 
 ### Back End Stories
 News - ( 3 Stories )
+* Flight News <br>
+* Discovery News <br>
+* SETI News <br>
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/news/news03.png)
-* Flight News
+
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/news/news02.png)
-* Discovery News
+
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/news/news01.png)
-* SETI News
+
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/news/news04.png)
 
 ISS
+![](https://github.com/jeremiahd/JobPlacement/blob/master/news/news03.png)
+
+![](https://github.com/jeremiahd/JobPlacement/blob/master/news/news01.png)
+
+![](https://github.com/jeremiahd/JobPlacement/blob/master/news/news02.png)
+
+![](https://github.com/jeremiahd/JobPlacement/blob/master/news/news04.png)
 
 Glossary
 
