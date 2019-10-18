@@ -79,3 +79,6 @@ During my time at TTA...<br><br>
 * My task was to work with the base template, and each existing app's templates to create a consistency among the views that followed a proper DOM model.
 
 # Other Skills
+* some
+* other
+* skills
