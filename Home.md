@@ -16,7 +16,7 @@ During my time at TTA...<br><br>
 [Template Inheritance](#template-inheritance)
 
 
-### Other Skills<br>
+### General <br>
 [Other Skills](#other-skills)
 
 
