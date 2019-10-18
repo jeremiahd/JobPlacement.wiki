@@ -14,8 +14,10 @@ During my time at TTA...<br><br>
 ### Front End Stories<br>
 [Nav Bar Functionality](#nav-bar-functionality)<br>
 [Template Inheritance](#template-inheritance)
-<br>
-<br>
+
+
+### Other Skills<br>
+[Other Skills](#other-skills)
 
 
 
