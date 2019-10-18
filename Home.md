@@ -35,6 +35,7 @@ During my time at TTA...<br><br>
 
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/news/news04.png)
 
+
 # ISS
 [top](#)
 
@@ -46,6 +47,7 @@ During my time at TTA...<br><br>
 
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/iss/iss04.png)
 
+
 # Glossary
 [top](#)
 
@@ -56,6 +58,7 @@ During my time at TTA...<br><br>
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/glossary/glossary02.png)
 
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/glossary/glossary01.png)
+
 
 # Planets
 [top](#)
@@ -70,6 +73,7 @@ During my time at TTA...<br><br>
 
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/planets/planets03.png)
 
+
 # Front End Stories
 [top](#)
 ### Nav Bar Functionality
@@ -77,6 +81,7 @@ During my time at TTA...<br><br>
 
 ### Template Inheritance
 * My task was to work with the base template, and each existing app's templates to create a consistency among the views that followed a proper DOM model.
+
 
 # Other Skills
 * some
