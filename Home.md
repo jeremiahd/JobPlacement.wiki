@@ -3,9 +3,11 @@
 
 ### Introduction
 During my time at TTA...
-Back End Stories
-[create an anchor](#News)
-Front End Stories
+
+Back End Stories<br>
+[News](#News)<br>
+Front End Stories<br>
+<br>
 
 ### Back End Stories
 News - ( 3 Stories )
