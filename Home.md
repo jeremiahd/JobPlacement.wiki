@@ -1,10 +1,10 @@
-# Jeremiah Davis<br>
-## The Tech Academy Live Project<br>
-<br>
+# Jeremiah Davis
+## The Tech Academy Live Project
+
 ### Introduction
-During my time at TTA...<br>
+During my time at TTA...
 <br>
-**Back End Stories**<br>
+Back End Stories<br>
 [News](#news)<br>
 [ISS](#iss)<br>
 [Glossary](#glossary)<br>
