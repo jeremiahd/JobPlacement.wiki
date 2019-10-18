@@ -20,13 +20,13 @@ News - ( 3 Stories )
 ![](https://github.com/jeremiahd/JobPlacement/blob/master/news/news04.png)
 
 ISS
-![](https://github.com/jeremiahd/JobPlacement/blob/master/news/news03.png)
+![](https://github.com/jeremiahd/JobPlacement/blob/master/iss/iss03.png)
 
-![](https://github.com/jeremiahd/JobPlacement/blob/master/news/news01.png)
+![](https://github.com/jeremiahd/JobPlacement/blob/master/iss/iss01.png)
 
-![](https://github.com/jeremiahd/JobPlacement/blob/master/news/news02.png)
+![](https://github.com/jeremiahd/JobPlacement/blob/master/iss/iss02.png)
 
-![](https://github.com/jeremiahd/JobPlacement/blob/master/news/news04.png)
+![](https://github.com/jeremiahd/JobPlacement/blob/master/iss/iss04.png)
 
 Glossary
 
